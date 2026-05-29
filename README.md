@@ -25,3 +25,5 @@ A simple and interactive Productivity Dashboard built using HTML, CSS, and JavaS
 ## Author
 
 Mohit Singh
+
+GitHub: https://github.com/Mohit18singh
